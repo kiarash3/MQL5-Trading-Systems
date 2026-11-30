@@ -1,6 +1,6 @@
 # MQL5 Trading Systems 
 #ئث
-A collection of algorithmic trading systems, Expert Advisors (EAs), and trading experiments developed using **MQL5** and **MetaTrader 5**.
+A collection of algorithmic trading systems, Expert Advisors (EAs), and trading experiments developed using **MQL5** and **MetaTrader**.
 
 ## About This Repository
 
